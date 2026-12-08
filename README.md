@@ -132,16 +132,10 @@ cd server
 npm install
 ```
 
-Créer un fichier `server/.env` :
+Copier `server/.env.example` en `server/.env`, puis renseigner `DB_PASSWORD` et `JWT_SECRET` :
 
-```env
-PORT=5000
-DB_HOST=localhost
-DB_USER=root
-DB_PASSWORD=votre_mot_de_passe
-DB_NAME=fratrie_du_bitume
-JWT_SECRET=votre_cle_secrete_jwt
-JWT_EXPIRES_IN=7d
+```bash
+cp .env.example .env
 ```
 
 Lancer le serveur en développement :
