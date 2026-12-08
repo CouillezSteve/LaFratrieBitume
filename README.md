@@ -107,6 +107,22 @@ mysql -u root -p --default-character-set=utf8mb4 < schema.sql
 
 > ⚠️ Le script commence par `DROP DATABASE IF EXISTS fratrie_du_bitume` : une base existante de ce nom est effacée.
 
+Pour charger les données de départ (catégories, badges) et les données de test :
+
+```bash
+mysql -u root -p --default-character-set=utf8mb4 < seed.sql
+```
+
+Comptes de test (mot de passe commun : `Fratrie2026!`) :
+
+| Pseudo | Email | Rôle |
+|---|---|---|
+| admin_fratrie | admin@fratrie.test | admin |
+| julie_mt07 | julie@fratrie.test | membre |
+| le_mecano | mecano@fratrie.test | membre |
+| tom_a2 | tom@fratrie.test | membre |
+| rider_discord | rider@fratrie.test | membre (connexion Discord uniquement) |
+
 ### 3. Installation du back-end
 
 Depuis la racine du projet :
@@ -245,7 +261,8 @@ la-fratrie-du-bitume/
 │   ├── middlewares/
 │   ├── routes/
 │   ├── database/
-│   │   └── schema.sql
+│   │   ├── schema.sql
+│   │   └── seed.sql
 │   ├── server.js
 │   └── package.json
 │
