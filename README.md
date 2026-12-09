@@ -28,6 +28,7 @@ Reporté en V2 : abonnement VIP, messagerie privée, synchronisation Discord.
 - [Cahier des charges](docs/cahier-des-charges.md)
 - [MCD et règles de gestion](docs/conception/MCD.md), schéma Looping dans `docs/conception/`
 - [Script SQL](server/database/schema.sql)
+- [Journal de bord](docs/journal.md)
 
 ## Lancer le projet en local
 
@@ -80,6 +81,7 @@ Pas encore commencé.
 LaFratrieBitume/
 ├── docs/
 │   ├── cahier-des-charges.md
+│   ├── journal.md
 │   └── conception/
 ├── server/
 │   ├── config/
@@ -96,7 +98,8 @@ LaFratrieBitume/
 - [x] Cahier des charges
 - [x] MCD, MLD et script SQL
 - [x] Socle de l'API
-- [ ] Authentification
+- [x] Inscription et connexion (JWT)
+- [ ] Middleware d'authentification
 - [ ] Forum
 - [ ] Profil et garage
 - [ ] Sorties
