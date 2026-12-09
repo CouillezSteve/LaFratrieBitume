@@ -2,6 +2,9 @@ import 'dotenv/config';
 import express from 'express';
 import cors from 'cors';
 import pool from './config/db.js';
+import authRoutes from './routes/auth.routes.js';
+
+
 
 const app = express();
 app.use(cors({ origin: process.env.CLIENT_URL }));
@@ -11,6 +14,8 @@ app.get('/api/health', async (req, res) => {
     await pool.query('SELECT 1');
     res.json({ status: 'ok' });
 });
+
+app.use('/api/auth', authRoutes);
 
 app.use((err, req, res, next) => {
     console.error(err);
