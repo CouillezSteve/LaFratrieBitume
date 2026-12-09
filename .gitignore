@@ -9,6 +9,9 @@ build/
 *.log
 *.lo1
 
+.postman/
+/postman/
+
 .DS_Store
 Thumbs.db
 .vscode/
