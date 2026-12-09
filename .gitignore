@@ -1,17 +1,24 @@
 node_modules/
-dist/
-build/
 
 .env
 .env.*
 !.env.example
 
+dist/
+build/
+coverage/
+
 *.log
-*.lo1
+npm-debug.log*
+
+.vscode/
+.idea/
+
+.DS_Store
+Thumbs.db
+desktop.ini
 
 .postman/
 /postman/
 
-.DS_Store
-Thumbs.db
-.vscode/
+*.lo1
